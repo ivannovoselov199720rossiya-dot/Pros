@@ -1,0 +1,28 @@
+{
+  "name": "pros-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pros — генератор продающих текстов объявлений (Chrome/Edge MV3)",
+  "license": "MIT",
+  "author": "Pros Extension",
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "ai",
+    "stable-diffusion",
+    "ollama",
+    "copywriting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ivannovoselov199720rossiya-dot/Pros.git"
+  },
+  "homepage": "https://github.com/ivannovoselov199720rossiya-dot/Pros#readme",
+  "bugs": {
+    "url": "https://github.com/ivannovoselov199720rossiya-dot/Pros/issues"
+  },
+  "scripts": {
+    "lint": "node scripts/lint.js",
+    "build": "node scripts/build.js"
+  }
+}
