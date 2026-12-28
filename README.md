@@ -43,8 +43,7 @@
 ## Обратная связь и поддержка
 
 * **По вопросам и предложениям:** [ivan.novoselov.1997.20rossiya@gmail.com](mailto:ivan.novoselov.1997.20rossiya@gmail.com)
-* **ЮMoney:** 4100119704784541
-* **Перевод по ссылке:** https://yoomoney.ru
+
 ---
 
 ## Поддержка автора
